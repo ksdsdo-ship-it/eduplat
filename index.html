@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мини-облако для учебы: инструкция студента</title>
+<meta name="description" content="Как пользоваться образовательной облачной средой: материалы, обсуждение, оценки, уведомления в Telegram.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1b2230;--mut:#5d687c;--ac:#2656e0;--ac2:#e8eefc;--bd:#e1e5ec;--ok:#1b8a5e}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1a1f2a;--tx:#e8ebf2;--mut:#a0aabd;--ac:#7b9dff;--ac2:#232c45;--bd:#2b3243;--ok:#4cc79a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 36px}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:99px;padding:3px 12px;font-size:14px;margin-bottom:14px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+header p{font-size:19px;color:var(--mut);max-width:680px;margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+nav a{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:7px 14px;text-decoration:none;font-size:15px}
+section{padding:34px 0;border-top:1px solid var(--bd)}
+h2{font-size:26px;margin:0 0 18px}
+h3{font-size:18px;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;margin-bottom:34px}
+.num{width:44px;height:44px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;display:grid;place-items:center;font-size:19px}
+.step img{width:100%;height:auto;border:1px solid var(--bd);border-radius:10px;margin-top:12px;display:block}
+.step p{margin:4px 0}
+code{background:var(--ac2);border-radius:5px;padding:1px 6px;font-size:.92em}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd)}th{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+.files a{display:flex;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin-bottom:8px;text-decoration:none;color:var(--tx)}
+.files a span{color:var(--mut);font-size:14px;white-space:nowrap}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mut)}
+footer{padding:30px 0 50px;color:var(--mut);font-size:14px;border-top:1px solid var(--bd)}
+@media(max-width:560px){.step{grid-template-columns:1fr}.num{width:36px;height:36px;font-size:16px}header{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">Образовательная среда</span>
+  <h1>Учебные материалы, вопросы преподавателю и оценки в одном месте</h1>
+  <p>Эта страница объясняет, как студенту работать в мини-облачной образовательной среде: найти материал, задать вопрос, посмотреть оценки и получать уведомления в Telegram.</p>
+  <nav><a href="#how">Как начать</a><a href="#modules">Что есть в среде</a><a href="#materials">Материалы</a><a href="#faq">Вопросы и ответы</a></nav>
+</header>
+
+<section id="modules">
+  <h2>Что есть в среде</h2>
+  <div class="grid">
+    <div class="card"><h3>📁 Хранение</h3><p>Лекции, лабораторные и конспекты лежат в облаке и разложены по папкам и дисциплинам. Есть поиск по названию и тегам.</p></div>
+    <div class="card"><h3>💬 Совместная работа</h3><p>У каждого материала есть обсуждение: задайте вопрос, и преподаватель ответит прямо под файлом.</p></div>
+    <div class="card"><h3>📊 Оценки и прогресс</h3><p>В разделе «Оценки» видны ваши результаты и средний процент по всем работам.</p></div>
+    <div class="card"><h3>🔔 Уведомления</h3><p>Telegram-бот сообщает о новых материалах и присылает файлы по команде.</p></div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>Как начать: пять шагов</h2>
+
+  <div class="step"><div class="num">1</div><div>
+    <h3>Войдите в среду</h3>
+    <p>Откройте адрес среды, который дал преподаватель, и введите логин и пароль. Пароль выдаёт преподаватель, не передавайте его другим.</p>
+    <img src="img/login.jpg" alt="Страница входа в образовательную платформу" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="num">2</div><div>
+    <h3>Найдите и скачайте материал</h3>
+    <p>На вкладке «Файлы» выберите папку слева или введите слово в строку поиска, например <code>sql</code>. Кнопка «Скачать» сохраняет файл на ваше устройство. Материалы, которые вам не предназначены (например, тесты с ответами), в списке не отображаются.</p>
+    <img src="img/student.jpg" alt="Список материалов студента" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="num">3</div><div>
+    <h3>Задайте вопрос по материалу</h3>
+    <p>Нажмите значок 💬 рядом с файлом, напишите вопрос и нажмите «Отправить». Цифра рядом со значком показывает, сколько сообщений уже есть. Отвечает преподаватель или другие студенты.</p>
+    <img src="img/comments.jpg" alt="Обсуждение материала" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="num">4</div><div>
+    <h3>Смотрите свои оценки</h3>
+    <p>Вкладка «Оценки» показывает работы, баллы, процент и ваш средний результат. Чужие оценки вам недоступны.</p>
+    <img src="img/grades.jpg" alt="Оценки студента" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="num">5</div><div>
+    <h3>Подключите Telegram (по желанию)</h3>
+    <p>Нажмите «Привязать Telegram» вверху страницы: появится код. Откройте бота, который назвал преподаватель, нажмите Start и отправьте <code>/link КОД</code>. Код действует 10 минут и работает один раз.</p>
+    <table>
+      <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+      <tbody>
+        <tr><td><code>/search слово</code></td><td>искать материалы</td></tr>
+        <tr><td><code>/get 3</code></td><td>прислать файл №3 в чат</td></tr>
+        <tr><td><code>/me</code></td><td>показать, под каким аккаунтом вы вошли</td></tr>
+        <tr><td><code>/unlink</code></td><td>отвязать Telegram</td></tr>
+      </tbody>
+    </table>
+    <p>После привязки бот сам пришлёт сообщение, когда появится новый материал.</p>
+  </div></div>
+</section>
+
+<section id="materials">
+  <h2>Открытые материалы</h2>
+  <p style="color:var(--mut);margin-top:-8px">Эти файлы можно скачать без входа. Остальные материалы находятся в самой среде.</p>
+  <div class="files">
+    <a href="materials/lecture1-relational-model.pdf"><b>Лекция 1. Реляционная модель данных</b><span>PDF · базы данных</span></a>
+    <a href="materials/lab1-sql-select.docx"><b>Лабораторная работа 1. Запросы SELECT</b><span>DOCX · базы данных</span></a>
+    <a href="materials/lecture2-osi-model.pdf"><b>Лекция 2. Модель OSI</b><span>PDF · сети</span></a>
+    <a href="materials/python-basics-notes.pdf"><b>Основы Python. Конспект</b><span>PDF · программирование</span></a>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Вопросы и ответы</h2>
+  <details><summary>Не могу войти</summary><p>Проверьте раскладку клавиатуры и регистр букв. Если пароль забыт, обратитесь к преподавателю: он сбросит его через администратора.</p></details>
+  <details><summary>Я не вижу материал, о котором говорил преподаватель</summary><p>Часть материалов доступна только преподавателям. Если файл должен быть доступен студентам, напишите об этом в обсуждении другого материала или преподавателю лично.</p></details>
+  <details><summary>Бот не отвечает на /link</summary><p>Код действует 10 минут и только один раз. Нажмите «Привязать Telegram» ещё раз и отправьте новый код. Если бот молчит совсем, возможно, он сейчас выключен: сообщите преподавателю.</p></details>
+  <details><summary>Кто видит мои действия?</summary><p>Среда ведёт журнал входов и скачиваний для учебной аналитики (например, какие материалы популярны). Преподаватель видит сводные данные по группе. Пароли нигде не хранятся в открытом виде.</p></details>
+</section>
+
+<footer>
+  Мини-облачная образовательная среда · учебный проект. Эта страница статическая и опубликована на GitHub Pages; сама среда работает на сервере преподавателя.
+</footer>
+</div>
+</body>
+</html>
